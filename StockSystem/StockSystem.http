@@ -1,0 +1,6 @@
+@StockSystem_HostAddress = http://localhost:5123
+
+GET {{StockSystem_HostAddress}}/ProductController/
+Accept: application/json
+
+###
